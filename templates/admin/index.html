@@ -1,0 +1,11 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+  {% for label, value in cards %}
+  <div style="background:#0f1535;color:#ddd6fe;border-radius:12px;padding:20px;min-width:200px">
+    <div>{{ label }}</div>
+    <div style="font-size:32px;font-weight:700">{{ value }}</div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

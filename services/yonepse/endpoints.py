@@ -1,0 +1,21 @@
+"""File paths inside the Yonepse repository (checked against the real repo)."""
+LIVE = "data/market/live.json"
+STATUS = "data/market/status.json"
+INDICES = "data/market/indices.json"
+SECTOR_INDICES = "data/market/sector_indices.json"
+SUMMARY = "data/market/summary.json"
+SUPPLY_DEMAND = "data/market/supply_demand.json"
+SECURITIES = "data/other/securities.json"
+SECTORS = "data/other/sector_codes.json"
+PROFILES = "data/company/profiles.json"
+FINANCIALS = "data/company/financials.json"
+IPO_UPCOMING = "data/ipo/upcoming.json"
+IPO_OLD = "data/ipo/old.json"
+DIVIDENDS = "data/dividend/history.json"
+NOTICES = "data/notify/notices.json"
+DISCLOSURES = "data/notify/disclosures.json"
+LTP_MANIFEST = "data/ltp/manifest.json"
+
+
+def ltp_month(month):
+    return f"data/ltp/monthly/{month}.json"

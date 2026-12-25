@@ -1,0 +1,4 @@
+/* Dark navy sidebar with a lavender accent */
+#nav-sidebar, #nav-sidebar > div { background-color: #0f1535 !important; }
+#nav-sidebar a, #nav-sidebar span, #nav-sidebar h2 { color: #ddd6fe !important; }
+html.dark body { background-color: #0a0e27; }

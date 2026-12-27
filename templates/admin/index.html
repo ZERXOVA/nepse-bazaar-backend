@@ -1,11 +1,78 @@
+
 {% extends "admin/base_site.html" %}
+
 {% block content %}
-<div style="display:flex;flex-wrap:wrap;gap:16px">
-  {% for label, value in cards %}
-  <div style="background:#0f1535;color:#ddd6fe;border-radius:12px;padding:20px;min-width:200px">
-    <div>{{ label }}</div>
-    <div style="font-size:32px;font-weight:700">{{ value }}</div>
-  </div>
-  {% endfor %}
+
+<style>
+    .dashboard-cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 18px;
+        margin: 24px 0;
+    }
+
+    .dashboard-card {
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 14px;
+        padding: 22px;
+        transition: box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .dashboard-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+    }
+
+    .dashboard-card-label {
+        color: #64748b;
+        font-size: 14px;
+        font-weight: 500;
+        margin-bottom: 12px;
+    }
+
+    .dashboard-card-value {
+        color: #166534;
+        font-size: 30px;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+    }
+
+    .dashboard-card-accent {
+        width: 36px;
+        height: 4px;
+        background: #16a34a;
+        border-radius: 10px;
+        margin-bottom: 18px;
+    }
+
+    @media (max-width: 600px) {
+        .dashboard-cards {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+<div class="dashboard-cards">
+
+    {% for label, value in cards %}
+
+    <div class="dashboard-card">
+
+        <div class="dashboard-card-accent"></div>
+
+        <div class="dashboard-card-label">
+            {{ label }}
+        </div>
+
+        <div class="dashboard-card-value">
+            {{ value }}
+        </div>
+
+    </div>
+
+    {% endfor %}
+
 </div>
+
 {% endblock %}

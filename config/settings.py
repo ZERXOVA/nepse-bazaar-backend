@@ -47,7 +47,7 @@ INSTALLED_APPS = [
     "rest_framework_simplejwt.token_blacklist",
     *[f"apps.{name}" for name in (
         "accounts", "market", "companies", "wallet", "trading", "portfolio",
-        "watchlist", "announcements", "analytics", "reports",
+        "watchlist", "announcements", "analytics", "reports", "predictions",
     )],
 ]
 

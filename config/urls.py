@@ -22,4 +22,5 @@ urlpatterns = [
     path("api/watchlist/", include("apps.watchlist.urls")),
     path("api/analytics/", include("apps.analytics.urls")),
     path("api/reports/", include("apps.reports.urls")),
+    path("api/predictions/", include("apps.predictions.urls")),
 ]

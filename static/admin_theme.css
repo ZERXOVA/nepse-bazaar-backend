@@ -1,4 +1,53 @@
-/* Dark navy sidebar with a lavender accent */
-#nav-sidebar, #nav-sidebar > div { background-color: #0f1535 !important; }
-#nav-sidebar a, #nav-sidebar span, #nav-sidebar h2 { color: #ddd6fe !important; }
-html.dark body { background-color: #0a0e27; }
+
+/* NEPSE Bazaar - Light Admin Theme */
+
+html,
+body {
+    background-color: #f8fafc;
+}
+
+/* Sidebar */
+#nav-sidebar,
+#nav-sidebar > div {
+    background-color: #ffffff !important;
+}
+
+#nav-sidebar a,
+#nav-sidebar span,
+#nav-sidebar h2 {
+    color: #334155 !important;
+}
+
+#nav-sidebar a:hover {
+    background-color: #f0fdf4 !important;
+    color: #15803d !important;
+}
+
+/* Main content */
+#content {
+    background-color: #f8fafc;
+}
+
+/* Tables */
+#changelist table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Buttons */
+button,
+input[type="submit"] {
+    border-radius: 8px !important;
+}
+
+/* Form fields */
+input,
+select,
+textarea {
+    border-radius: 8px !important;
+}
+
+/* Remove dark navy styling */
+html.dark body {
+    background-color: #f8fafc;
+}
